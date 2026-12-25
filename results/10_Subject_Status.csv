@@ -1,0 +1,21 @@
+Subject,Eyes_Open_Total,Eyes_Closed_Total,Eyes_Open_Accepted,Eyes_Closed_Accepted,Status
+2,30,30,20,30,Included
+3,30,30,8,30,Included
+4,30,30,24,30,Included
+5,30,30,30,30,Included
+6,30,30,12,30,Included
+7,30,30,11,30,Included
+8,30,30,17,26,Included
+9,30,30,2,30,Excluded: insufficient retained epochs
+10,30,30,18,29,Included
+11,30,30,26,30,Included
+12,30,30,20,30,Included
+13,30,30,19,29,Included
+14,30,30,27,30,Included
+15,30,30,28,30,Included
+16,30,30,30,30,Included
+17,30,30,26,30,Included
+18,30,30,3,30,Excluded: insufficient retained epochs
+19,30,30,22,30,Included
+20,30,30,28,30,Included
+21,30,30,25,30,Included
